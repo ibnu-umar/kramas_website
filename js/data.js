@@ -68,7 +68,7 @@ const siteData = {
     ],
     jadwal_pelaksanaan: [
         { event: "Pengajian Bersih Desa", time: "Jumat Pertama Muharam, 19.30 WIB" },
-        { event: "Ziarah Makam Leluhur", time: "Sabtu Pertama Muharam, 15.00 WIB" },
+        { event: "Ziarah Makam Leluhur", time: "Jumat Pertama Muharam, 15.00 WIB" },
         { event: "Kirab Budaya Kramas dan pentas kuda lumping", time: "Sabtu Pertama Muharam, 10.00 WIB" },
         { event: "Pentas Wayang Kulit", time: "Sabtu Pertama Muharam, 20.00 WIB" }
     ],
